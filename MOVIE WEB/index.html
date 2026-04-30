@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOVIE MANIA | Suggestion Website</title>
+    <meta name="description" content="Discover your next favorite movie with MOVIE MANIA. Filter by language, genre, and mood.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1 id="main-title">MOVIE MANIA</h1>
+            <p class="tagline">Find the perfect movie for your vibe</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="filters" id="filter-section">
+            <div class="filter-group">
+                <h3>Languages</h3>
+                <div class="button-row" id="lang-filters">
+                    <button class="filter-btn active" data-type="lang" data-value="all">All</button>
+                    <button class="filter-btn" data-type="lang" data-value="English">English</button>
+                    <button class="filter-btn" data-type="lang" data-value="Malayalam">Malayalam</button>
+                    <button class="filter-btn" data-type="lang" data-value="Hindi">Hindi</button>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h3>Genres</h3>
+                <div class="button-row" id="genre-filters">
+                    <button class="filter-btn active" data-type="genre" data-value="all">All</button>
+                    <button class="filter-btn" data-type="genre" data-value="Action">Action</button>
+                    <button class="filter-btn" data-type="genre" data-value="Thriller">Thriller</button>
+                    <button class="filter-btn" data-type="genre" data-value="Comedy">Comedy</button>
+                    <button class="filter-btn" data-type="genre" data-value="Animation">Animation</button>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h3>Moods</h3>
+                <div class="button-row" id="mood-filters">
+                    <button class="filter-btn active" data-type="mood" data-value="all">All</button>
+                    <button class="filter-btn" data-type="mood" data-value="Intense">Intense</button>
+                    <button class="filter-btn" data-type="mood" data-value="Mysterious">Mysterious</button>
+                    <button class="filter-btn" data-type="mood" data-value="Fun">Fun</button>
+                    <button class="filter-btn" data-type="mood" data-value="Happy">Happy</button>
+                    <button class="filter-btn" data-type="mood" data-value="Excited">Excited</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="movie-grid" id="movie-grid">
+            <!-- Cards will be injected by JavaScript -->
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MOVIE MANIA. All rights reserved.</p>
+    </footer>
+
+    <!-- Trailer Modal -->
+    <div id="trailer-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="video-container">
+                <iframe id="trailer-video" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
